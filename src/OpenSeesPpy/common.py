@@ -168,7 +168,7 @@ class OpenSeesCommon:
   format = LogType.python
   inLineComment = ""
   log_import_line = ""
-  log_alias = "oph"
+  log_alias = "opp"
 
   @classmethod
   def tagNextCommand(cls, cmnt: str) -> None:

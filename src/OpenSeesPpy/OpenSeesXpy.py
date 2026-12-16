@@ -36,8 +36,8 @@ class OpenSeesXpy(OpenSeesCommon):
   This class is the source of truth for command shapes/options and executes through `ops`.
   """
 
-  log_import_line = "from OpenSeesPpy import DirType, OpenSeesPpy as oph"
-  log_alias = "oph"
+  log_import_line = "from OpenSeesPpy import DirType, OpenSeesPpy as opp"
+  log_alias = "opp"
 
   uniaxialMaterial: _UniaxialMaterialCommandsFull
   nDMaterial: _NDMaterialCommands

@@ -13,7 +13,7 @@
 - Supports Python **3.12 – 3.14** (64-bit) with clean diagnostics if an unsupported interpreter or platform is used.
 
 ### 2. Core Command Wrapper & Logging (`OpenSeesPpy`, `Model`, `common`)
-- Drop-in Python API (`OpenSeesPpy` / `oph`) wrapping all `OpenSeesP` model-building, material, element, constraint, load, recorder, and analysis commands.
+- Drop-in Python API (`OpenSeesPpy` / `opp`) wrapping all `OpenSeesP` model-building, material, element, constraint, load, recorder, and analysis commands.
 - **Command Logging (`LogType`)**: Built-in `cmndsLog` recording (`LogType.File`, `LogType.Stdout`, etc.) that emits standalone, human-readable, reproducible Python scripts directly from any analysis run.
 - **Unit & Coordinate Enumerations**: Strongly-typed `DirType` (`X`, `Y`, `Z`), `LengthUnit`, `ForceUnit`, and `Units` / `UnitsItem` helpers for consistent SI (`N_M`) and imperial workflows.
 - **Diagnostics (`OpenSeesMessageTracker`)**: Captures OpenSees solver warnings, convergence diagnostics, and `OpenSeesP.OpenSeesError` exceptions cleanly in Python.
@@ -54,15 +54,15 @@ This produces the installable `.whl` inside `dist/`.
 ## Quick Start (Standalone `cmndsLog` Execution)
 
 ```python
-from OpenSeesPpy import DirType, OpenSeesPpy as oph
+from OpenSeesPpy import DirType, OpenSeesPpy as opp
 
-oph.model("Basic", "-ndm", 3, "-ndf", 6)
-oph.upDir(DirType.Z)
+opp.model("Basic", "-ndm", 3, "-ndf", 6)
+opp.upDir(DirType.Z)
 
-oph.node(1, 0.0, 0.0, 0.0)
-oph.fix(1, 1, 1, 1, 1, 1, 1)
+opp.node(1, 0.0, 0.0, 0.0)
+opp.fix(1, 1, 1, 1, 1, 1, 1)
 
-oph.uniaxialMaterial("Elastic", 1, 2.0e11)
+opp.uniaxialMaterial("Elastic", 1, 2.0e11)
 print("OpenSeesPpy ready!")
 ```
 
