@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OpenSeesPpy"
+version = "0.1.7"
+description = "OpenSeesPpy — High-level Python wrapper and object-oriented FE/structural modeling interface for OpenSeesP"
+readme = "README.md"
+requires-python = ">=3.12,<3.15"
+license = "MIT"
+authors = [{ name = "Payeh-app", email = "OpenSeesHouse@gmail.com" }]
+urls = { Homepage = "https://github.com/Payeh-app/OpenSeesPpy", Repository = "https://github.com/Payeh-app/OpenSeesPpy", Engine = "https://github.com/Payeh-app/OpenSeesP" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Scientific/Engineering",
+]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+OpenSeesPpy = ["*.pyd", "*.so"]
