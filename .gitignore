@@ -1,5 +1,6 @@
 __pycache__/
 *.py[cod]
+!src/OpenSeesPpy/OpenSeesP_*.pyd
 *$py.class
 *.egg-info/
 build/
