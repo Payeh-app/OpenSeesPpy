@@ -12,7 +12,6 @@
    - Automatically resolves and loads the compiled `OpenSeesP` C++ extension matching the active Python interpreter (`3.12`–`3.14`, 64-bit):
      - **Windows x64**: `src/OpenSeesPpy/OpenSeesP_312.pyd`, `OpenSeesP_313.pyd`, `OpenSeesP_314.pyd`
      - **Linux x86_64**: `src/OpenSeesPpy/OpenSeesP_312.cpython-312-x86_64-linux-gnu.so`, `313`, `314`
-   - Supports `OPENSEESHPY_PREBUILT` directory override for custom or staged builds.
 2. **Core Wrapper & Isolated `Model` (`OpenSeesPpy.py`, `common.py`)**:
    - Drop-in `OpenSeesPpy` (`opp`) module-level API plus instantiable isolated `Model()` containers (multiple independent FE models in one Python process).
    - Built-in `cmndsLog` script recording (`LogType.File`, `LogType.Stdout`, etc.) that emits standalone reproducible Python scripts.
@@ -39,15 +38,16 @@
 
 ## Installation
 
-### From Prebuilt Wheel (Recommended)
+Install directly from the GitHub repository:
 ```bash
-pip install openseesppy-0.1.7-cp312-cp312-win_amd64.whl
+pip install git+https://github.com/Payeh-app/OpenSeesPpy.git
 ```
 
-### Build Wheel from Source
-Ensure `OpenSeesP_312.pyd` (built from `OpenSeesP`) is present in `src/OpenSeesPpy/`, then run:
+Or clone and install locally:
 ```bash
-python scripts/build_wheel.py
+git clone https://github.com/Payeh-app/OpenSeesPpy.git
+cd OpenSeesPpy
+pip install .
 ```
 
 ---

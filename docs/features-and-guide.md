@@ -10,7 +10,7 @@ This document details the layered Python architecture of **`OpenSeesPpy`**, its 
 
 | Layer | Module / Package | Responsibility |
 | :--- | :--- | :--- |
-| **Layer 0: Binary Loader** | `_binary.py` | Detects 64-bit Windows/Linux and Python `3.12`–`3.14`, loads `OpenSeesP_3xx.pyd` / `.so` from `src/OpenSeesPpy/` (or `OPENSEESHPY_PREBUILT`). |
+| **Layer 0: Binary Loader** | `_binary.py` | Detects 64-bit Windows/Linux and Python `3.12`–`3.14` and loads `OpenSeesP_3xx.pyd` / `.so` from `src/OpenSeesPpy/`. |
 | **Layer 1: Core & Diagnostics** | `OpenSeesPpy.py`, `common.py` | Exposes `OpenSeesPpy` (`opp`), `Model`, `OpenSeesMessageTracker`, `LogType`, `DirType`, `UnitsItem`, and `cmndsLog` script recording. |
 | **Layer 2: Typed Command Builders** | `OpenSeesXpy.py`, `commands/*.py`, `generalizedimk_args.py` | Exposes strongly-typed command namespaces (`OpenSeesXpy.<category>.<Type>(...)`) with full parameter signatures and docstrings for IDE autofill. |
 | **Layer 3: Object-Oriented Graph** | `opx/*.py`, `opx/types/vector.py` | Exposes high-level OO structural entities (`feModel`, `geoModel`, `geo`, `bim`, `nodes`, `elements`, `materials`, `sections`, `recorders`, `analysis`). |

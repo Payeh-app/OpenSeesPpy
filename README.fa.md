@@ -12,7 +12,6 @@
    - افزونه کامپایل‌شده `C++` متناظر با مفسر فعال پایتون (`3.12` تا `3.14`، ۶۴ بیتی) را به‌طور خودکار شناسایی و بارگذاری می‌کند:
      - **ویندوز x64**: `src/OpenSeesPpy/OpenSeesP_312.pyd`، `OpenSeesP_313.pyd`، `OpenSeesP_314.pyd`
      - **لینوکس x86_64**: `src/OpenSeesPpy/OpenSeesP_312.cpython-312-x86_64-linux-gnu.so`، `313`، `314`
-   - از متغیر محیطی `OPENSEESHPY_PREBUILT` برای بارگذاری از مسیر دلخواه پشتیبانی می‌کند.
 2. **لایه هسته و مدل ایزوله (`OpenSeesPpy.py`، `common.py`)**:
    - رابط `OpenSeesPpy` (`opp`) در سطح ماژول به‌همراه کلاس قابل نمونه‌سازی و ایزوله `Model()` (اجرای هم‌زمان چند مدل مستقل در یک فرایند پایتون).
    - ثبت خودکار اسکریپت دستورات (`cmndsLog` با `LogType.File`، `LogType.Stdout` و غیره) برای تولید اسکریپت پایتون مستقل و بازتولیدپذیر.
@@ -39,15 +38,16 @@
 
 ## نصب
 
-### از فایل Wheel آماده (پیشنهادی)
+نصب مستقیم از مخزن گیت‌هاب:
 ```bash
-pip install openseesppy-0.1.7-cp312-cp312-win_amd64.whl
+pip install git+https://github.com/Payeh-app/OpenSeesPpy.git
 ```
 
-### ساخت Wheel از کد منبع
-اطمینان حاصل کنید که فایل `OpenSeesP_312.pyd` (ساخته‌شده از `OpenSeesP`) در مسیر `src/OpenSeesPpy/` قرار دارد، سپس اجرا کنید:
+یا کلون کردن مخزن و نصب محلی:
 ```bash
-python scripts/build_wheel.py
+git clone https://github.com/Payeh-app/OpenSeesPpy.git
+cd OpenSeesPpy
+pip install .
 ```
 
 ---

@@ -10,7 +10,7 @@
 
 | لایه | ماژول / بسته | مسئولیت |
 | :--- | :--- | :--- |
-| **لایه ۰: بارگذار باینری** | `_binary.py` | تشخیص ویندوز/لینوکس ۶۴ بیتی و پایتون `3.12` تا `3.14` و بارگذاری `OpenSeesP_3xx.pyd` / `.so` از `src/OpenSeesPpy/` (یا `OPENSEESHPY_PREBUILT`). |
+| **لایه ۰: بارگذار باینری** | `_binary.py` | تشخیص ویندوز/لینوکس ۶۴ بیتی و پایتون `3.12` تا `3.14` و بارگذاری `OpenSeesP_3xx.pyd` / `.so` از `src/OpenSeesPpy/`. |
 | **لایه ۱: هسته و عیب‌یابی** | `OpenSeesPpy.py`، `common.py` | ارائه `OpenSeesPpy` (`opp`)، `Model`، `OpenSeesMessageTracker`، `LogType`، `DirType`، `UnitsItem` و ثبت اسکریپت `cmndsLog`. |
 | **لایه ۲: سازنده‌های تایپ‌شده** | `OpenSeesXpy.py`، `commands/*.py`، `generalizedimk_args.py` | ارائه زیرفضاهای تایپ‌شده (`OpenSeesXpy.<category>.<Type>(...)`) با امضای کامل پارامترها و راهنمای `autofill` در محیط توسعه. |
 | **لایه ۳: گراف شیءگرا** | `opx/*.py`، `opx/types/vector.py` | ارائه موجودیت‌های سطح بالای سازه‌ای (`feModel`، `geoModel`، `geo`، `bim`، `nodes`، `elements`، `materials`، `sections`، `recorders`، `analysis`). |
